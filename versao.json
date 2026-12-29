@@ -1,0 +1,16 @@
+{
+  "versao": "0.16.0",
+  "notas": "**Full Changelog**: https://github.com/IanSousa04/revisao/compare/0.15.0...0.16.0",
+  "nativo": "569664ff92af0388",
+  "publicadoEm": "2026-12-29T01:17:12.893Z",
+  "apk": {
+    "arquivo": "revisao-0.16.0.apk",
+    "tamanho": 6731925,
+    "sha256": "c042d2b96911e0d674ebfee592032197e83c3ccd861dee09808b2ac5f7174d87"
+  },
+  "web": {
+    "arquivo": "web-0.16.0.zip",
+    "tamanho": 4574590,
+    "sha256": "754a20b00c7c7fb54179378f32c11e6e74ae47dd64dc392b8400aa315ce12a66"
+  }
+}
